@@ -44,6 +44,6 @@
   "dependencies": {
     "@ontos-protocol/parser": "1.0.0",
     "@ontos-protocol/schema": "1.0.0",
-    "fast-xml-parser": "^5.8.0"
+    "fast-xml-parser": "^5.9.3"
   }
 }
